@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAMJEX GLOBAL INTERNATIONAL</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7f1;
+  color: #183522;
+}
+
+.main-header {
+  background: #002b12;
+  padding: 10px;
+  width: 100%;
+  overflow: hidden;
+  text-align: center;
+}
+
+.company-logo {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  margin: auto;
+}
+
+nav {
+  background: #003b19;
+  padding: 15px;
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hero {
+  background: linear-gradient(135deg,#00250e,#075326,#003b19);
+  color: white;
+  padding: 65px 22px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #ddb64f;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  line-height: 1.7;
+  color: #e5eadf;
+}
+
+.btn {
+  background: #ddb64f;
+  color: #102b16;
+  padding: 13px 22px;
+  border: 1px solid #f4d77d;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 22px;
+  cursor: pointer;
+}
+
+.section {
+  padding: 35px 20px;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #075326;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border: 1px solid #e2d3a3;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+  color: #075326;
+  margin-bottom: 12px;
+}
+
+.card p {
+  line-height: 1.6;
+  color: #596579;
+  font-size: 14px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #98701b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.account {
+  background: #e7efe5;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer {
+  background: #071b0d;
+  color: #ddb64f;
+  text-align: center;
+  padding: 25px 15px;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+</style>
+</head>
+
+
+
+<body>
+
+
+<header class="main-header">
+  <img src="namjex-logo.png"
+       alt="NAMJEX GLOBAL"
+       class="company-logo">
+</header>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#shopping">Shopping</a>
+  <a href="#finance">Finance</a>
+  <a href="#business">Business</a>
+  <a href="#account">My Account</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Welcome to NAMJEX GLOBAL</h1>
+  <p>
+    Connecting Commerce, Finance and Business
+    Through Innovation and Technology.
+  </p>
+  <button class="btn" onclick="document.getElementById('services').scrollIntoView()">
+    Explore Our Platform
+  </button>
+</section>
+
+<section class="section" id="services">
+  <h2>Our Services</h2>
+
+  <div class="cards">
+
+    <div class="card" id="shopping">
+      <h3>Online Shopping</h3>
+      <p>
+        Discover products, shop online,
+        manage orders and enjoy convenient
+        shopping services.
+      </p>
+      <a href="#account">Explore Shopping →</a>
+    </div>
+
+    <div class="card" id="finance">
+      <h3>Financial Services</h3>
+      <p>
+        Access digital wallet services,
+        payment facilities and financial
+        transaction management.
+      </p>
+      <a href="#account">Explore Finance →</a>
+    </div>
+
+    <div class="card" id="business">
+      <h3>Business Management</h3>
+      <p>
+        Manage business activities,
+        monitor sales, track inventory
+        and view business reports.
+      </p>
+      <a href="#account">Explore Business →</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="account" id="account">
+  <h2>Customer Account</h2>
+  <p>Manage your personal NAMJEX GLOBAL account.</p>
+
+  <div>
+  <input
+  type="text"
+  id="namjexFullName"
+  placeholder="Enter your full name"
+  required
+  style="padding:12px; width:90%; margin:8px 0;"
+>
+
+<input
+  type="tel"
+  id="namjexPhone"
+  placeholder="Enter your phone number"
+  required
+  style="padding:12px; width:90%; margin:8px 0;"
+>
+<input
+  type="email"
+  id="namjexEmail"
+  placeholder="Enter your email"
+  required
+  style="padding:12px; width:90%; margin:8px 0;"
+>
+
+<input
+  type="password"
+  id="namjexPassword"
+  placeholder="Create or enter your password"
+  required
+  style="padding:12px; width:90%; margin:8px 0;"
+>
+    <button class="btn" type="button" id="namjexSignup">
+      Create My Account
+    </button>
+
+    <button class="btn" type="button" id="namjexLogin">
+      Login
+    </button>
+
+    <p id="namjexMessage" role="status"></p>
+ <p id="namjexUserInfo"></p> 
+  </div>
+</section>
+<section id="namjexDashboard" style="display:none; padding:25px;">
+
+  <h2>Welcome to Your NAMJEX Dashboard</h2>
+
+  <p id="namjexDashboardEmail"></p>
+
+  <h3>My Account</h3>
+  <p>Manage your NAMJEX GLOBAL account.</p>
+
+  <h3>My Wallet</h3>
+  <p>Wallet balance: ₦0.00</p>
+
+  <h3>My Orders</h3>
+  <p>You have no orders yet.</p>
+
+</section>
+
+
+<footer>
+  <h3>NAMJEX GLOBAL INTERNATIONAL</h3>
+  <p>Innovation | Commerce | Finance | Enterprise</p>
+  <p>Building Opportunities Across Borders.</p>
+  <p>© 2026 NAMJEX GLOBAL. All Rights Reserved.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {const SUPABASE_URL = "https://pppyejljtivwglcxghjg.supabase.co";
+
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_ZqAO33WlI0VK5AygWL_CiA_taPvPRjS";
+
+const namjexDB = supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_PUBLISHABLE_KEY
+);
+
+console.log("NAMJEX SUPABASE CONNECTED");
+
+const emailInput = document.getElementById("namjexEmail");
+const fullNameInput = document.getElementById("namjexFullName");
+const phoneInput = document.getElementById("namjexPhone");const passwordInput = document.getElementById("namjexPassword");
+const message = document.getElementById("namjexMessage");
+const userInfo = document.getElementById("namjexUserInfo");
+const signupButton = document.getElementById("namjexSignup");
+const loginButton = document.getElementById("namjexLogin");
+
+if (signupButton && loginButton && emailInput && passwordInput && message && fullNameInput && phoneInput) {
+
+  signupButton.addEventListener("click", async function () {
+    const email = emailInput.value.trim();
+    const password = passwordInput.value;
+const fullName = fullNameInput.value.trim();
+const phone = phoneInput.value.trim();
+    if (!email || !password) {
+      message.textContent = "Please enter your email and password.";
+      return;
+    }
+
+    message.textContent = "Creating your account...";
+
+    const { data, error } = await namjexDB.auth.signUp({
+  email: email,
+  password: password,
+  options: {
+    data: {
+      full_name: fullName,
+      phone: phone
+    }
+  }
+});
+
+    if (error) {
+      message.textContent = error.message;
+      return;
+    }
+
+    message.textContent = data.session
+      ? "Your NAMJEX account has been created successfully!"
+      : "Account created. Please check your email to confirm.";
+  });
+
+  loginButton.addEventListener("click", async function () {
+    const email = emailInput.value.trim();
+    const password = passwordInput.value;
+
+    if (!email || !password) {
+  message.textContent = "Please enter your email and password.";
+  return;
+    }
+
+    message.textContent = "Logging in...";
+
+    const { data, error } = await namjexDB.auth.signInWithPassword({
+      email: email,
+      password: password
+    });
+
+    if (error) {
+      message.textContent = error.message;
+      return;
+    }
+
+  if (userInfo) {
+  userInfo.textContent = "Logged in as: " + data.user.email;
+}
+
+document.getElementById("namjexDashboard").style.display = "block";
+
+document.getElementById("namjexDashboardEmail").textContent =
+  "Customer email: " + data.user.email;
+  });
+
+} else {
+  console.error("NAMJEX account elements were not found.");
+}
+
+});
+</script>
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const NAMJEX_SUPABASE_URL = "https://pppyejljtivwglcxghjg.supabase.co";
+
+const NAMJEX_SUPABASE_KEY = "sb_publishable_ZqAO33WlI0VK5AygWL_CiA_taPvPRjS";
+
+const namjexSupabase = window.supabase.createClient(
+    NAMJEX_SUPABASE_URL,
+    NAMJEX_SUPABASE_KEY
+);
+
+console.log("NAMJEX Supabase connected successfully!");
+</script>
+</body>
+</html>
